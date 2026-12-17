@@ -4,14 +4,14 @@ namespace Chatbot;
 partial class Form1
 {
     private System.ComponentModel.IContainer? components = null;
-    private Label lblModel;
-    private ComboBox cmbModeller;
-    private Button btnModelleriYenile;
-    private RichTextBox rtbSohbet;
-    private TextBox txtMesaj;
-    private Button btnGonder;
-    private Button btnTemizle;
-    private Label lblDurum;
+    private Label lblModel = null!;
+    private ComboBox cmbModeller = null!;
+    private Button btnModelleriYenile = null!;
+    private RichTextBox rtbSohbet = null!;
+    private TextBox txtMesaj = null!;
+    private Button btnGonder = null!;
+    private Button btnTemizle = null!;
+    private Label lblDurum = null!;
 
     protected override void Dispose(bool disposing)
     {
