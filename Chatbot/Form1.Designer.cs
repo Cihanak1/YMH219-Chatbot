@@ -21,6 +21,7 @@ partial class Form1
 
     private void InitializeComponent()
     {
+        Font = new Font("Segoe UI", 10F);
         lblModel = new Label();
         cmbModeller = new ComboBox();
         btnModelleriYenile = new Button();
@@ -78,12 +79,11 @@ partial class Form1
         lblDurum.Size = new Size(784, 50);
         lblDurum.Text = "Ollama bağlantısı bekleniyor...";
         lblDurum.AutoEllipsis = true;
-        AutoScaleDimensions = new SizeF(7F, 15F);
-        AutoScaleMode = AutoScaleMode.Font;
+        AutoScaleDimensions = new SizeF(96F, 96F);
+        AutoScaleMode = AutoScaleMode.Dpi;
         ClientSize = new Size(820, 595);
         MinimumSize = new Size(836, 634);
         Controls.AddRange(new Control[] { lblModel, cmbModeller, btnModelleriYenile, btnTemizle, rtbSohbet, txtMesaj, btnGonder, lblDurum });
-        Font = new Font("Segoe UI", 10F);
         Name = "Form1";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "YMH219 - Yerel LLM Sohbet Botu | Cihan Akalın";
