@@ -70,6 +70,20 @@ Visual Studio ile `YMH219-Chatbot.sln` dosyasını açın, **Chatbot** projesini
 
 ![Bağlam testi](screenshots/ekran2.png)
 
+### Kullanıcının manuel test görüntüleri
+
+Aşağıdaki görüntüler kullanıcı tarafından çalışan uygulamadan alınıp paylaşıldı. Başlangıç bağlantısını, Türkçe sohbeti, kod örneği yanıtını ve Sohbeti Temizle işleminden sonraki ekranı gösterir.
+
+![Ollama bağlantısı ve başlangıç ekranı](screenshots/baslangic.png)
+
+![Manuel Türkçe sohbet testi](screenshots/turkce-sohbet.png)
+
+![Modelin kod örneği yanıtı](screenshots/kod-ornegi.png)
+
+Kod örneği görseli modelin yanıt ürettiğini gösterir; üretilen Python kodunun doğruluğu veya çalışması test edilmedi.
+
+![Sohbeti Temizle sonrası ekran](screenshots/sohbet-temizleme.png)
+
 ## Testler
 
 ```powershell
@@ -91,7 +105,7 @@ Son çalıştırmada **28 kontrol geçti**. Ayrıntılar ve manuel kontrol liste
 - Uzun konuşmalar modelin bağlam sınırına ulaşabilir. Gerekirse sohbet temizlenmelidir.
 - Markdown biçimlendirmesi düz metin görünür.
 - Geçmiş yalnızca bellekte tutulur. Model değişince geçmiş korunur; yeni konuşma için Sohbeti Temizle kullanılmalıdır.
-- Son aşamada arayüz otomasyonu yapılmadı. Pencerenin yanıt vermesi, hata etiketleri ve düğmeyle temizleme manuel kontrol bekliyor.
+- Son aşamada arayüz otomasyonu yapılmadı. Kullanıcının görselleri Türkçe sohbeti ve düğmeyle ekrandaki geçmişin temizlendiğini gösteriyor. Yanıt sırasında pencerenin yanıt vermesi ve hata etiketleri için manuel kontrol bekliyor.
 
 ## Öğrenci bilgileri
 

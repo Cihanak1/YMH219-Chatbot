@@ -36,6 +36,19 @@ Kontrollü yanıtlar yalnızca test projesindedir; uygulama gerçek yerel modele
 Önceki aşamada Türkçe mesajların görüntülenmesi, gerçek sohbet, bağlam, boş mesaj uyarısı ve beklerken Gönder düğmesinin kapanması gözlendi.
 Son aşamada fare, klavye veya arayüz otomasyonu kullanılmadı; yeni ekran görüntüsü alınmadı.
 
+## Kullanıcının paylaştığı manuel test görüntüleri
+
+Kullanıcı daha sonra dört gerçek uygulama görüntüsü paylaştı. Dosyalar değiştirilmeden kopyalandı; kaynak ve kopyaların SHA256 değerleri karşılaştırılarak eşleştiği doğrulandı. Önceki ekran1.png ve ekran2.png korundu.
+
+| Dosya | Görüntüden doğrulanan durum |
+| --- | --- |
+| baslangic.png | qwen3.5:4b seçili ve Ollama bağlı etiketi görünüyor |
+| turkce-sohbet.png | Kullanıcı mesajı ve Türkçe asistan yanıtı görünüyor |
+| kod-ornegi.png | Modelin Python kod örneği yanıtı ve sohbet geçmişi görünüyor |
+| sohbet-temizleme.png | Sohbet alanı boş ve temizleme durum etiketi görünüyor |
+
+Statik görseller, istek sırasında pencerenin donmadığını veya hata etiketlerinin çalıştığını doğrulamaz. Temizleme sonrasında modelin eski bağlamı hatırlamaması terminalde test edildi; bu dört görsel bu kontrolü göstermiyor. Görseldeki Python kodu çalıştırılmadı veya doğrulanmadı.
+
 ## Manuel arayüz kontrol listesi
 
 Uygulamayı `dotnet run --project Chatbot/Chatbot.csproj -c Release` ile açın.
@@ -46,4 +59,4 @@ Uygulamayı `dotnet run --project Chatbot/Chatbot.csproj -c Release` ile açın.
 4. Sohbeti Temizle'ye basın; ekranın temizlendiğini ve yeniden sorulduğunda eski adın hatırlanmadığını kontrol edin.
 5. Sonradan doğal bir bağlantı hatası oluşursa durum etiketini, geçmişin korunmasını ve yeniden denemeyi kontrol edin. Bu kontrol için çalışan Ollama servisini durdurmayın.
 
-Üçüncü, dördüncü ve beşinci maddelerin arayüz davranışları son aşamada doğrulanmadı. Karşılık gelen servis hata ve bağlam yolları terminalde test edildi.
+Üçüncü ve beşinci maddelerin arayüz davranışları son aşamada doğrulanmadı. Dördüncü maddedeki ekran temizliği kullanıcının görseliyle doğrulandı; model bağlamının temizliği terminalde test edildi. Karşılık gelen servis hata yolları da terminalde test edildi.
